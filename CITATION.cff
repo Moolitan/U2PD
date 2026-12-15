@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use U2PD, please cite our DATE 2027 paper."
+title: "U2PD: Two-Level Pipelined Dataflow for LLM Inference on FPGA"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Wang
+    given-names: Shaohua
+  - family-names: Wang
+    given-names: Jiajun
+  - family-names: Wang
+    given-names: Tianze
+  - family-names: Cao
+    given-names: Qiang
+  - family-names: Jiang
+    given-names: Hong
+  - family-names: Yao
+    given-names: Jie
+preferred-citation:
+  type: conference-paper
+  title: "U2PD: Two-Level Pipelined Dataflow for LLM Inference on FPGA"
+  authors:
+    - family-names: Wang
+      given-names: Shaohua
+    - family-names: Wang
+      given-names: Jiajun
+    - family-names: Wang
+      given-names: Tianze
+    - family-names: Cao
+      given-names: Qiang
+    - family-names: Jiang
+      given-names: Hong
+    - family-names: Yao
+      given-names: Jie
+  conference:
+    name: "Design, Automation & Test in Europe Conference & Exhibition (DATE)"
+  collection-title: "2027 Design, Automation & Test in Europe Conference & Exhibition (DATE)"
+  year: 2027
+  status: in-press

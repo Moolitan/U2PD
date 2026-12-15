@@ -1,0 +1,24 @@
+U2PD
+Two-Level Pipelined Dataflow for LLM Inference on FPGA
+
+U2PD incorporates work from TeraFly / LoopLynx.
+Upstream source: https://github.com/zjnyly/TeraFly
+License: Apache License, Version 2.0 (see LICENSE)
+
+The U2PD contributors adapted the kernels for GPT-2 345M on the Alveo
+U55C. Changes include the MP, MHA and LRG partition, inter-kernel
+streams, head-interleaved QKV processing, deferred KV writes and
+model-parallel exchanges between two nodes.
+
+Upstream Alveo build templates
+Copyright 2019-2021 Xilinx, Inc.
+
+Related publications
+
+Jianing Zheng and Gang Chen.
+LoopLynx: A Scalable Dataflow Architecture for Efficient LLM Inference.
+DATE, 2025.
+
+Jianing Zheng, Gang Chen, Libo Huang, Xin Lou and Wei-shi Zheng.
+Terafly: A Multi-Node FPGA Based Accelerator Design for Efficient
+Cooperative Inference in LLMs. IEEE TCAD, 2025.

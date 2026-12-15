@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Modified for U2PD from TeraFly / LoopLynx. See NOTICE.
+
+// Attention requantization scales: shape [NUM_LAYER=24]
+// Replace with values from W8A8 SmoothQuant calibration on GPT-2 345M
+const float attn_alpha[NUM_LAYER] = {
+    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
+    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
+    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
+    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f
+};
